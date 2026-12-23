@@ -26,15 +26,15 @@ processing, visualization and application logic.
 
 ## Development
 
-Phase 0: Project Foundation
-Phase 1: Geospatial Core
-Phase 2: Scientific Computation
-Phase 3: Terrain Processing
-Phase 4: Terminal Application
-Phase 5: Desktop GUI
-Phase 6: Interactive Visualization
-Phase 7: Testing and Optimization
-Phase 8: Packaging and Release
+- Phase 0: Project Foundation
+- Phase 1: Geospatial Core
+- Phase 2: Scientific Computation
+- Phase 3: Terrain Processing
+- Phase 4: Terminal Application
+- Phase 5: Desktop GUI
+- Phase 6: Interactive Visualization
+- Phase 7: Testing and Optimization
+- Phase 8: Packaging and Release
 
 ## Installation
 
@@ -42,3 +42,27 @@ Phase 8: Packaging and Release
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+```
+
+
+## Geospatial Core
+
+Everest-FCS currently provides:
+
+- Validated geographic coordinate models.
+- CRS resolution and coordinate transformations.
+- WGS84 UTM conversion.
+- MGRS coordinate conversion.
+- Offline-safe datum transformation checks.
+- Lambert Conformal Conic projections.
+
+See the [Geospatial Core Documentation](docs/geospatial-core.md)
+for installation assumptions, examples, supported ranges, and limitations.
+
+### Run tests
+
+```powershell
+ruff check src tests
+ruff format --check src tests
+pytest -v
+```
