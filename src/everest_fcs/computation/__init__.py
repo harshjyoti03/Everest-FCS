@@ -1,5 +1,9 @@
 """Scientific computation modules."""
 
+from everest_fcs.computation.interpolation import (
+    interpolate_1d,
+    linear_interpolate,
+)
 from everest_fcs.computation.matrices import (
     Matrix,
     add_matrices,
@@ -38,7 +42,9 @@ __all__ = [
     "dot_product",
     "euclidean_distance",
     "identity_matrix",
+    "interpolate_1d",
     "inverse_matrix",
+    "linear_interpolate",
     "magnitude",
     "matrix_vector_product",
     "multiply_matrices",
