@@ -1,5 +1,11 @@
 """Scientific computation modules."""
 
+from everest_fcs.computation.integration import (
+    cumulative_integral,
+    integrate_samples,
+    simpson_rule,
+    trapezoidal_rule,
+)
 from everest_fcs.computation.interpolation import (
     interpolate_1d,
     linear_interpolate,
@@ -38,10 +44,12 @@ __all__ = [
     "create_matrix",
     "create_vector",
     "cross_product",
+    "cumulative_integral",
     "determinant",
     "dot_product",
     "euclidean_distance",
     "identity_matrix",
+    "integrate_samples",
     "interpolate_1d",
     "inverse_matrix",
     "linear_interpolate",
@@ -49,7 +57,9 @@ __all__ = [
     "matrix_vector_product",
     "multiply_matrices",
     "normalize_vector",
+    "simpson_rule",
     "subtract_matrices",
     "subtract_vectors",
     "transpose_matrix",
+    "trapezoidal_rule",
 ]
