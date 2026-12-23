@@ -1,0 +1,8 @@
+pyproj
+mgrs
+numpy
+scipy
+PyQt6
+pyqtgraph
+pytest
+ruff

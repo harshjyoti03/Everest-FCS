@@ -1,0 +1,21 @@
+{
+    "application": {
+        "name": "Everest-FCS",
+        "version": "0.1.0",
+        "environment": "development"
+    },
+    "geospatial": {
+        "default_crs": "EPSG:4326",
+        "coordinate_precision": 8,
+        "axis_order": "longitude_latitude"
+    },
+    "visualization": {
+        "theme": "dark",
+        "default_plot": "geospatial"
+    },
+    "logging": {
+        "level": "INFO",
+        "directory": "logs",
+        "filename": "everest.log"
+    }
+}

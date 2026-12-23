@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "everest-fcs"
+version = "0.1.0"
+description = "Offline Geospatial Engineering and Scientific Simulation Platform"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pyproj",
+    "mgrs",
+    "numpy",
+    "scipy",
+    "PyQt6",
+    "pyqtgraph"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
