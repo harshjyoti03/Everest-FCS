@@ -59,6 +59,14 @@ from .error_analysis import (
     relative_error,
     root_mean_squared_error,
 )
+from .numerical_methods import (
+    bisection_method,
+    newton_raphson,
+    numerical_derivative,
+    numerical_gradient,
+    secant_method,
+    second_derivative,
+)
 
 __all__ = [
     "Matrix",
@@ -67,6 +75,7 @@ __all__ = [
     "add_matrices",
     "add_vectors",
     "angle_between_vectors",
+    "bisection_method",
     "correlation_coefficient",
     "covariance",
     "create_matrix",
@@ -92,13 +101,18 @@ __all__ = [
     "mean_squared_error",
     "median",
     "multiply_matrices",
+    "newton_raphson",
     "normalize_vector",
+    "numerical_derivative",
+    "numerical_gradient",
     "outlier_bounds",
     "percentage_error",
     "percentile",
     "propagate_uncertainty",
     "relative_error",
     "root_mean_squared_error",
+    "secant_method",
+    "second_derivative",
     "simpson_rule",
     "standard_deviation",
     "subtract_matrices",
