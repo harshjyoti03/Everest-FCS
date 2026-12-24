@@ -49,9 +49,21 @@ from everest_fcs.computation.vectors import (
     subtract_vectors,
 )
 
+from .error_analysis import (
+    absolute_error,
+    maximum_absolute_error,
+    mean_absolute_error,
+    mean_squared_error,
+    percentage_error,
+    propagate_uncertainty,
+    relative_error,
+    root_mean_squared_error,
+)
+
 __all__ = [
     "Matrix",
     "Vector",
+    "absolute_error",
     "add_matrices",
     "add_vectors",
     "angle_between_vectors",
@@ -74,12 +86,19 @@ __all__ = [
     "linear_interpolate",
     "magnitude",
     "matrix_vector_product",
+    "maximum_absolute_error",
     "mean",
+    "mean_absolute_error",
+    "mean_squared_error",
     "median",
     "multiply_matrices",
     "normalize_vector",
     "outlier_bounds",
+    "percentage_error",
     "percentile",
+    "propagate_uncertainty",
+    "relative_error",
+    "root_mean_squared_error",
     "simpson_rule",
     "standard_deviation",
     "subtract_matrices",
