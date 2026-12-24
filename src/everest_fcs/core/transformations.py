@@ -1,4 +1,4 @@
-﻿"""Coordinate and planar geometry transformation utilities."""
+"""Coordinate and planar geometry transformation utilities."""
 
 import math
 from collections.abc import Sequence
@@ -37,17 +37,14 @@ def _validate_coordinates(
     coordinates: Sequence[Sequence[float]],
 ) -> tuple[Coordinate2D, ...]:
     """Validate a non-empty sequence of two-dimensional coordinates."""
-    if isinstance(coordinates, (str, bytes)) or not isinstance(
-        coordinates, Sequence
-    ):
+    if isinstance(coordinates, (str, bytes)) or not isinstance(coordinates, Sequence):
         raise TypeError("coordinates must be a sequence of coordinate pairs.")
 
     if not coordinates:
         raise ValueError("coordinates cannot be empty.")
 
     return tuple(
-        _validate_point(f"coordinates[{index}]", point)
-        for index, point in enumerate(coordinates)
+        _validate_point(f"coordinates[{index}]", point) for index, point in enumerate(coordinates)
     )
 
 
@@ -65,10 +62,7 @@ def translate_coordinates(
     offset_x = _validate_number("dx", dx)
     offset_y = _validate_number("dy", dy)
 
-    return tuple(
-        (x + offset_x, y + offset_y)
-        for x, y in points
-    )
+    return tuple((x + offset_x, y + offset_y) for x, y in points)
 
 
 def rotate_coordinates(
@@ -96,16 +90,8 @@ def rotate_coordinates(
         relative_x = x - origin_x
         relative_y = y - origin_y
 
-        rotated_x = (
-            origin_x
-            + relative_x * cosine
-            - relative_y * sine
-        )
-        rotated_y = (
-            origin_y
-            + relative_x * sine
-            + relative_y * cosine
-        )
+        rotated_x = origin_x + relative_x * cosine - relative_y * sine
+        rotated_y = origin_y + relative_x * sine + relative_y * cosine
 
         rotated.append((rotated_x, rotated_y))
 
@@ -126,11 +112,7 @@ def scale_coordinates(
     """
     points = _validate_coordinates(coordinates)
     scale_x = _validate_number("factor_x", factor_x)
-    scale_y = (
-        scale_x
-        if factor_y is None
-        else _validate_number("factor_y", factor_y)
-    )
+    scale_y = scale_x if factor_y is None else _validate_number("factor_y", factor_y)
     origin_x, origin_y = _validate_point("origin", origin)
 
     return tuple(
@@ -158,7 +140,4 @@ def transform_coordinates(
     """
     points = _validate_coordinates(coordinates)
 
-    return tuple(
-        transform_xy(x, y, source_crs, target_crs)
-        for x, y in points
-    )
+    return tuple(transform_xy(x, y, source_crs, target_crs) for x, y in points)

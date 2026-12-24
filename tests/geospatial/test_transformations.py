@@ -1,4 +1,3 @@
-﻿
 """Tests for spatial coordinate transformations."""
 
 import math
