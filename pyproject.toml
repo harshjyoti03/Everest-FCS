@@ -12,6 +12,7 @@ dependencies = [
     "mgrs",
     "numpy",
     "scipy",
+    "shapely>=2.0,<3.0",
     "PyQt6",
     "pyqtgraph"
 ]
